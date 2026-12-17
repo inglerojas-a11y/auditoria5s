@@ -1,0 +1,40 @@
+AUDITORÍA 5S — APP INSTALABLE PARA EL CELULAR
+==============================================
+
+Esta carpeta es una app web instalable (PWA). Para que Chrome ofrezca
+"Instalar app", la carpeta tiene que estar publicada en una dirección
+https. Opción gratuita recomendada: GitHub Pages.
+
+PASO 1 — Subirla a GitHub Pages (una sola vez, ~10 minutos, desde la PC)
+  1. Crear una cuenta gratuita en https://github.com
+  2. Botón "New repository" → nombre: auditoria5s → Public → Create.
+  3. "uploading an existing file" → arrastrar TODOS los archivos de esta
+     carpeta (index.html, manifest.json, sw.js y los 3 íconos .png)
+     → "Commit changes".
+  4. Settings → Pages → Source: "Deploy from a branch" → Branch: main,
+     carpeta / (root) → Save.
+  5. Al minuto queda en: https://TU-USUARIO.github.io/auditoria5s/
+
+  (Alternativa: Netlify o Cloudflare Pages, arrastrando la carpeta.)
+
+PASO 2 — Instalarla en el teléfono Android
+  1. Abrir esa dirección en Chrome.
+  2. Menú ⋮ → "Instalar app" (o "Agregar a la pantalla principal" → Instalar).
+  3. Queda el ícono amarillo "5S" en el teléfono. Se abre a pantalla
+     completa, como cualquier app, y funciona sin internet.
+  En iPhone: abrir en Safari → Compartir → "Agregar a inicio".
+
+PASO 3 (opcional) — Generar un APK / publicar en Google Play
+  1. Entrar a https://www.pwabuilder.com
+  2. Pegar la dirección de GitHub Pages → "Package for stores" → Android.
+  3. Descarga un APK para instalar directo, o un paquete para subir a
+     Google Play (requiere cuenta de desarrollador de Google).
+
+IMPORTANTE
+  - En esta versión las auditorías se guardan EN CADA TELÉFONO.
+    Usá "Descargar CSV para Excel" (pestaña Historial) como respaldo
+    o para juntar los resultados de varios auditores.
+  - WhatsApp: el botón verde arma el mensaje con el resultado.
+  - Para cambiar preguntas: editar la lista "const S=[...]" en index.html.
+    Si cambiás archivos, subí también sw.js con la versión "auditoria5s-v2"
+    (y así sucesivamente) para que los teléfonos tomen la actualización.
